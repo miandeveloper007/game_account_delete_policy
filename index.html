@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Account &amp; Data Deletion — AppClusterX</title>
+<title>Account &amp; Data Deletion — PlayTable</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -107,85 +107,139 @@
 <div class="wrap">
 
   <h1>Account &amp; Data Deletion</h1>
-  <p class="meta">AppClusterX &nbsp;•&nbsp; Effective date: August 2, 2026</p>
+  <p class="meta">PlayTable &nbsp;•&nbsp; Effective date: December 12, 2026</p>
 
   <div class="card">
-    <strong>Summary:</strong> AppClusterX does not have user accounts, sign-in,
-    or a server backend — there is nothing stored anywhere except on your own
-    device. Because of this, there is no "account" to delete, but you can
-    delete all app data at any time using the steps below.
+    <strong>Summary:</strong> PlayTable gives every player an account, and you can
+    delete yours from inside the app in three taps. Deleting it erases your name,
+    your picture and everything on this phone, and closes the account for good.
+    Two things are deliberately kept, and they are listed in Section 3 so that
+    nothing here is a surprise.
   </div>
 
-  <h2>1. No Account System</h2>
-  <p>
-    AppClusterX does not require or offer account creation, sign-in, or
-    sign-up of any kind. You do not create a username/password, link an email,
-    or authenticate with any identity provider to use the app. Since no
-    account exists, there is no account for us to delete, suspend, or
-    deactivate on your behalf.
-  </p>
-
-  <h2>2. What Data Exists, and Where</h2>
-  <p>
-    The app stores a small amount of data locally on your device only —
-    display name, avatar, game statistics, and app preferences. This data is
-    never uploaded to a server operated by us, and we have no database,
-    backend, or admin system that holds a copy of it. Full details are in the
-    <a href="privacy-policy.html">Privacy Policy</a>.
-  </p>
-
-  <h2>3. How to Delete Your Data</h2>
-  <p>Because everything lives on your device, you are always in full control of it. Choose any of the following:</p>
-
-  <h3>Option A — Reset in-app</h3>
+  <h2>1. Delete Your Account In The App</h2>
   <ol>
-    <li>Open AppClusterX</li>
+    <li>Open <strong>PlayTable</strong></li>
     <li>Go to <strong>Settings</strong></li>
-    <li>Select <strong>Reset Profile</strong></li>
+    <li>Scroll to <strong>Delete account</strong> and confirm</li>
   </ol>
-  <p>This immediately and permanently clears your display name and avatar from the app.</p>
-
-  <h3>Option B — Clear app storage (removes everything, including stats and settings)</h3>
-  <ol>
-    <li>Open your device's <strong>Settings</strong> app</li>
-    <li>Go to <strong>Apps</strong> (or <strong>Apps &amp; notifications</strong>)</li>
-    <li>Select <strong>AppClusterX</strong></li>
-    <li>Tap <strong>Storage &amp; cache</strong></li>
-    <li>Tap <strong>Clear storage</strong> (or <strong>Clear data</strong>)</li>
-  </ol>
-  <p>This deletes your profile, game statistics, and preferences, resetting the app to a fresh install state.</p>
-
-  <h3>Option C — Uninstall the app</h3>
   <p>
-    Uninstalling AppClusterX from your device removes the app along with all
-    of its locally stored data.
+    The app asks our server to close the account first. If it cannot be reached,
+    nothing at all is deleted and you are asked to try again, so that you are never
+    left signed out of an account that still exists. Once the server confirms, your
+    sign-in is removed and this phone is wiped. You are then a fresh guest and can
+    start over.
+  </p>
+  <p>This cannot be undone, and there is no way to recover the account afterwards.</p>
+
+  <h2>2. What Is Deleted</h2>
+  <table>
+    <tr><th>Data</th><th>What happens</th></tr>
+    <tr>
+      <td>Your display name and your avatar</td>
+      <td>Erased on the server immediately and replaced with "Deleted player"</td>
+    </tr>
+    <tr>
+      <td>Your country</td>
+      <td>Erased</td>
+    </tr>
+    <tr>
+      <td>Your sign-in: a Google account, or an email address and password</td>
+      <td>Deleted from Firebase Authentication, so the email address we never stored ourselves is gone from there too</td>
+    </tr>
+    <tr>
+      <td>Your friends, your pending friend requests and your blocks</td>
+      <td>Closed with the account and no longer usable</td>
+    </tr>
+    <tr>
+      <td>Your presence, searchability and ability to be contacted</td>
+      <td>Switched off. You disappear from search, show as offline to everybody, and nobody can send you a request</td>
+    </tr>
+    <tr>
+      <td>Notifications</td>
+      <td>Stop. The server will not send to the account again</td>
+    </tr>
+    <tr>
+      <td>Everything stored on your phone: profile, level, coins, game statistics, match history, cached messages and all app settings</td>
+      <td>Wiped completely, as though the app had just been installed</td>
+    </tr>
+  </table>
+
+  <h2>3. What Is Kept, And Why</h2>
+  <p>
+    We would rather state this plainly than have you discover it later. Two things
+    survive a deletion.
+  </p>
+  <h3>Records of matches you played, and messages you sent to other people</h3>
+  <p>
+    A finished match is also your opponent's match, and a message you sent is also
+    sitting in somebody else's conversation. Deleting those rows would rewrite the
+    win record of every opponent you ever had, and remove half of a conversation the
+    other person is entitled to keep. They stay, pointing at an account identifier
+    that no longer names anybody, with your name and picture already erased.
+  </p>
+  <p>
+    If you want a particular message you sent removed, write to us at the address in
+    Section 6 and we will deal with it individually.
+  </p>
+  <h3>A record that this app was installed on this device</h3>
+  <p>
+    The app generates a random identifier for its own installation. It is not your
+    phone's hardware ID, not your advertising ID, and not anything that identifies
+    the device to anybody else. It is kept so that a player suspended for abuse
+    cannot escape the suspension by deleting the account and making a new one on the
+    same phone. It holds nothing about you beyond that.
   </p>
 
+  <h2>4. Deleting Only The Data On Your Phone</h2>
+  <p>
+    If you want to clear this device without closing your account, open your
+    device's <strong>Settings</strong> → <strong>Apps</strong> →
+    <strong>PlayTable</strong> → <strong>Storage &amp; cache</strong> →
+    <strong>Clear storage</strong>. Uninstalling the app does the same thing.
+  </p>
+  <p>
+    Neither closes your account. Signing back in restores your profile, progress and
+    friends from the server. Delete the account from inside the app if that is what
+    you want.
+  </p>
   <div class="card">
-    <strong>Note on device backups:</strong> if Android's automatic backup is
-    enabled on your phone, a copy of this local data may exist in your own
-    Google Account backup until it is next overwritten or you clear it from
-    your Google Account's backup settings. This backup is controlled by
-    Google and your device — we have no access to it and cannot delete it on
-    your behalf.
+    <strong>Note on device backups:</strong> if Android's automatic backup is enabled
+    on your phone, a copy of the app's local data may exist in your own Google Account
+    backup until it is next overwritten or you clear it from your Google Account's
+    backup settings. That backup is controlled by Google and by your device. We have
+    no access to it and cannot delete it on your behalf.
   </div>
 
-  <h2>4. Data We Hold Ourselves</h2>
+  <h2>5. Data Held By Others</h2>
   <p>
-    We do not operate any server, database, or analytics platform for this
-    app, so there is no copy of your data held by us to request deletion of.
-    If you believe this is inaccurate or have any related question, contact
-    us using the details below and we will investigate and respond.
+    Advertising, analytics, crash reporting and purchases are handled by Google, Meta
+    and the ad networks listed in the
+    <a href="https://miandeveloper007.github.io/games_privacy_policy/">Privacy Policy</a>, each under its own policy. You
+    can reset or delete the advertising ID those services use, for every app, in
+    Android Settings → Privacy → Ads. We can ask them to delete data associated with
+    your device on request: write to us at the address below.
+  </p>
+  <p>
+    Your Premium Pro subscription, if you have one, is held by Google Play and is not
+    cancelled by deleting your account. Cancel it in the Google Play Store under
+    <strong>Payments &amp; subscriptions → Subscriptions</strong>.
   </p>
 
-  <h2>5. Contact Us</h2>
+  <h2>6. If You Cannot Use The App</h2>
+  <p>
+    If you have lost access to the device or the account and still want it deleted,
+    email us from the address the account was created with, or send us your player
+    code (it looks like PT-ABCD1234, and is shown on your profile), and we will delete
+    it for you. We answer within 30 days.
+  </p>
   <p>
     Questions about account or data deletion can be sent to:
     <a href="mailto:miandeveloper007@gmail.com">miandeveloper007@gmail.com</a>
   </p>
 
   <footer>
-    <span class="pill">Effective August 2, 2026</span>
+    <span class="pill">Effective December 12, 2026</span>
   </footer>
 
 </div>
